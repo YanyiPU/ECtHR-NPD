@@ -1,0 +1,6 @@
+﻿case_id,judgment_year,published_y_binary,published_y_amount_eur,npd_awarded,npd_original_currency,npd_original_amount,npd_amount_eur,review_status,source_location,hudoc_url
+001-57624,1990,1,1000,1,GBP,1000,,euro_conversion_unverified,Operative point 4,https://hudoc.echr.coe.int/eng?i=001-57624
+001-57750,1992,0,0,1,ITL,5000000,,corrected_zero,Operative point 2 and paragraph 21,https://hudoc.echr.coe.int/eng?i=001-57750
+001-57867,1994,1,15000,1,SEK,15000,,euro_conversion_unverified,Operative point 2 and paragraph 26,https://hudoc.echr.coe.int/eng?i=001-57867
+001-58039,1997,1,10000,1,GBP,10000,,euro_conversion_unverified,"Paragraph 76, excluding the separate GBP 600 in paragraph 79",https://hudoc.echr.coe.int/eng?i=001-58039
+001-58264,1998,0,0,1,PLN,15000,,corrected_zero,Operative point 2(a) and paragraph 63,https://hudoc.echr.coe.int/eng?i=001-58264
